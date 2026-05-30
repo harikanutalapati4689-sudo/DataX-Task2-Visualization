@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Segment,State,Region,Category,Sub_Category,Sales,Profit,Quantity
+ORD-0001,22021-07-21,Consumer,Pennsylvania,Central,Office Supplies,Paper,2256.87,-112.87,8
+ORD-0002,22022-02-12,Corporate,New York,West,Office Supplies,Binders,950.03,-7.88,6
+ORD-0003,22022-03-03,Home Office,Georgia,Central,Technology,Phones,1943.19,760.98,9
+ORD-0004,22023-02-26,Consumer,Washington,Central,Technology,Accessories,4746.98,1817.22,2
+ORD-0005,22023-12-04,Home Office,New York,West,Technology,Computers,2501.13,-207.11,1
+ORD-0006,22022-04-10,Corporate,Illinois,East,Furniture,Tables,965.03,371.34,2
+ORD-0007,22023-12-15,Corporate,Pennsylvania,Central,Furniture,Tables,273.88,17.16,2
+ORD-0008,22023-01-12,Consumer,Michigan,West,Technology,Computers,127.4,14.23,1
+ORD-0009,22023-01-07,Home Office,California,Central,Office Supplies,Storage,3049.5,1107.43,9
+ORD-0010,22022-08-27,Home Office,Ohio,West,Technology,Computers,3346.32,654.7,6
+ORD-0011,22022-03-27,Home Office,Washington,Central,Office Supplies,Paper,3815.89,689.3,7
+ORD-0012,22021-03-04,Corporate,Georgia,Central,Technology,Accessories,205.57,44.86,4
+ORD-0013,22023-11-27,Consumer,Ohio,Central,Furniture,Chairs,1055.15,391.91,7
+ORD-0014,22021-09-11,Corporate,New York,South,Office Supplies,Binders,572.2,73.39,4
+ORD-0015,22022-01-20,Home Office,Michigan,South,Furniture,Bookcases,1397.05,312.72,9
+ORD-0016,22023-09-15,Corporate,Ohio,Central,Technology,Phones,2449.91,603.21,8
+ORD-0017,22021-01-02,Consumer,Pennsylvania,South,Office Supplies,Binders,1306.88,30.63,7
+ORD-0018,22023-01-05,Consumer,California,West,Office Supplies,Paper,4884.24,515.38,7
+ORD-0019,22022-06-27,Consumer,New York,Central,Technology,Phones,1248.17,294.65,8
+ORD-0020,22022-06-09,Consumer,Pennsylvania,East,Technology,Accessories,2024.18,623.88,1
+ORD-0021,22023-10-20,Home Office,Texas,South,Office Supplies,Binders,2584.86,34.24,7
+ORD-0022,22021-11-10,Corporate,Ohio,South,Technology,Phones,1738.28,-75.2,7
+ORD-0023,22021-02-05,Consumer,Georgia,South,Office Supplies,Storage,4981.46,1906.45,5
+ORD-0024,22023-03-24,Home Office,Michigan,West,Office Supplies,Storage,4288.81,438.55,1
+ORD-0025,22022-03-18,Corporate,Florida,South,Office Supplies,Paper,1892.8,700.46,9
+ORD-0026,22021-09-16,Home Office,Illinois,East,Furniture,Tables,920.83,-83.76,5
+ORD-0027,22023-06-06,Home Office,California,West,Office Supplies,Storage,1362.75,29.97,6
+ORD-0028,22023-02-05,Home Office,Pennsylvania,East,Technology,Accessories,1782.89,396.79,1
+ORD-0029,22021-12-06,Consumer,Texas,South,Technology,Accessories,4705.27,1773.72,5
+ORD-0030,22021-05-21,Consumer,Pennsylvania,West,Office Supplies,Paper,2882.85,1124.79,4
+ORD-0031,22021-10-14,Corporate,Texas,South,Office Supplies,Paper,4683.97,1161.69,8
+ORD-0032,22023-11-01,Corporate,Ohio,East,Furniture,Bookcases,1511.69,92.63,8
+ORD-0033,22022-07-13,Consumer,Ohio,East,Technology,Accessories,2127.92,59.8,8
+ORD-0034,22021-08-23,Consumer,Florida,West,Furniture,Bookcases,3524.74,1050.01,3
+ORD-0035,22022-03-26,Home Office,Ohio,East,Office Supplies,Binders,2354.71,403.41,6
+ORD-0036,22022-06-21,Corporate,Florida,West,Furniture,Tables,2708.56,171.52,8
+ORD-0037,22022-03-10,Consumer,Illinois,South,Technology,Accessories,3205.28,843.14,2
+ORD-0038,22023-12-23,Home Office,Pennsylvania,West,Furniture,Bookcases,3733.01,94.93,5
+ORD-0039,22022-10-16,Consumer,Washington,South,Office Supplies,Paper,824.36,20.71,6
+ORD-0040,22023-05-05,Consumer,California,West,Technology,Phones,3078.02,337.97,3
+ORD-0041,22021-04-07,Home Office,Washington,West,Furniture,Chairs,917.88,-83.91,5
+ORD-0042,22022-10-10,Home Office,Washington,East,Technology,Computers,4748.27,1630.27,4
+ORD-0043,22021-04-17,Consumer,California,East,Furniture,Bookcases,3098.46,1152.46,2
+ORD-0044,22021-03-01,Consumer,California,Central,Office Supplies,Binders,4112.17,875.77,1
+ORD-0045,22023-02-26,Consumer,New York,South,Furniture,Bookcases,3430.88,-220.97,8
+ORD-0046,22021-07-04,Home Office,New York,East,Furniture,Tables,634.92,157.69,8
+ORD-0047,22021-09-16,Corporate,Michigan,West,Technology,Phones,2864.18,538.36,3
+ORD-0048,22022-05-25,Home Office,Pennsylvania,Central,Furniture,Chairs,1231.05,295.36,7
+ORD-0049,22022-04-17,Consumer,California,East,Office Supplies,Paper,4140.96,248.56,3
+ORD-0050,22022-04-05,Home Office,Michigan,Central,Technology,Phones,2888.52,623.69,5
+ORD-0051,22023-09-14,Consumer,Washington,South,Office Supplies,Paper,611.65,223.54,7
+ORD-0052,22021-11-10,Home Office,Texas,West,Office Supplies,Binders,3543.87,1362.0,9
+ORD-0053,22022-08-05,Home Office,Illinois,West,Furniture,Chairs,410.18,127.54,2
+ORD-0054,22021-06-13,Consumer,Texas,East,Technology,Phones,4073.36,1521.91,9
+ORD-0055,22023-10-13,Home Office,Illinois,Central,Furniture,Bookcases,4536.45,-201.42,3
+ORD-0056,22023-09-17,Consumer,Georgia,South,Technology,Computers,3733.85,898.06,9
+ORD-0057,22022-12-16,Corporate,Washington,East,Technology,Phones,4890.61,870.54,5
+ORD-0058,22023-04-14,Home Office,Washington,Central,Furniture,Chairs,423.4,-7.15,1
+ORD-0059,22022-03-06,Corporate,Washington,West,Office Supplies,Storage,4510.73,-348.57,8
+ORD-0060,22022-12-04,Corporate,Florida,South,Technology,Computers,2939.1,-179.68,9
+ORD-0061,22021-05-06,Consumer,California,Central,Office Supplies,Binders,4078.29,988.44,3
+ORD-0062,22021-02-23,Home Office,Washington,South,Furniture,Bookcases,459.6,155.5,5
+ORD-0063,22021-11-27,Home Office,New York,West,Technology,Computers,2990.95,270.52,6
+ORD-0064,22021-03-06,Corporate,California,West,Office Supplies,Paper,712.57,-66.39,7
+ORD-0065,22023-05-17,Corporate,Washington,Central,Technology,Phones,2946.49,775.1,3
+ORD-0066,22021-04-08,Home Office,California,West,Technology,Computers,1181.78,278.72,2
+ORD-0067,22022-03-12,Corporate,New York,East,Office Supplies,Binders,2624.81,855.93,6
+ORD-0068,22023-07-11,Consumer,Michigan,East,Technology,Computers,3787.93,796.05,2
+ORD-0069,22022-02-02,Corporate,New York,East,Office Supplies,Storage,3201.39,567.95,3
+ORD-0070,22022-07-10,Home Office,Pennsylvania,West,Technology,Computers,2641.83,657.34,4
+ORD-0071,22022-06-15,Consumer,Florida,West,Technology,Computers,2488.46,160.2,3
+ORD-0072,22023-03-19,Consumer,Illinois,Central,Technology,Accessories,2600.42,1005.21,3
+ORD-0073,22022-05-17,Consumer,Georgia,East,Technology,Phones,2766.14,462.53,2
+ORD-0074,22021-09-26,Corporate,Michigan,West,Furniture,Tables,3454.53,538.31,1
+ORD-0075,22023-08-14,Home Office,Florida,Central,Technology,Phones,2448.39,512.03,7
+ORD-0076,22023-03-26,Home Office,Pennsylvania,East,Furniture,Chairs,4481.27,698.36,2
+ORD-0077,22021-12-22,Home Office,Michigan,Central,Furniture,Bookcases,149.35,9.12,7
+ORD-0078,22021-04-13,Consumer,Michigan,South,Furniture,Tables,2396.15,185.83,9
+ORD-0079,22023-08-05,Corporate,Illinois,South,Furniture,Bookcases,2953.35,538.19,9
+ORD-0080,22023-06-21,Home Office,New York,South,Furniture,Tables,3048.59,56.74,6
+ORD-0081,22023-08-08,Corporate,Florida,Central,Furniture,Tables,4488.99,-268.81,3
+ORD-0082,22023-06-19,Home Office,New York,East,Technology,Accessories,4876.58,708.93,6
+ORD-0083,22023-12-19,Corporate,Pennsylvania,East,Furniture,Chairs,1065.13,409.01,4
+ORD-0084,22022-06-13,Corporate,California,South,Technology,Phones,2927.13,-66.79,4
+ORD-0085,22022-05-02,Corporate,Illinois,West,Office Supplies,Storage,363.71,143.66,8
+ORD-0086,22021-11-17,Consumer,Michigan,West,Technology,Accessories,2392.17,485.73,3
+ORD-0087,22021-08-03,Corporate,New York,South,Technology,Computers,4955.1,12.39,3
+ORD-0088,22021-05-05,Home Office,Pennsylvania,South,Technology,Computers,1048.06,-19.05,5
+ORD-0089,22021-10-08,Corporate,Georgia,Central,Technology,Accessories,1992.6,614.32,7
+ORD-0090,22023-01-02,Consumer,Illinois,West,Furniture,Bookcases,1199.45,419.55,7
+ORD-0091,22023-03-08,Home Office,Pennsylvania,South,Furniture,Chairs,2186.06,145.17,3
+ORD-0092,22023-11-05,Corporate,California,Central,Furniture,Bookcases,3953.56,-95.53,1
+ORD-0093,22022-10-06,Corporate,Florida,West,Office Supplies,Storage,2495.21,691.97,6
+ORD-0094,22023-08-27,Consumer,Florida,Central,Technology,Accessories,792.09,11.58,2
+ORD-0095,22023-11-06,Corporate,Florida,Central,Office Supplies,Storage,1761.2,-16.21,8
+ORD-0096,22023-12-25,Corporate,Georgia,Central,Furniture,Bookcases,4563.67,-138.93,2
+ORD-0097,22021-08-22,Consumer,Florida,South,Technology,Accessories,3274.27,935.21,9
+ORD-0098,22022-11-26,Consumer,Pennsylvania,East,Office Supplies,Paper,2281.65,-98.98,5
+ORD-0099,22023-06-15,Consumer,Michigan,Central,Furniture,Tables,2618.25,512.23,5
+ORD-0100,22021-10-26,Consumer,Georgia,West,Technology,Phones,1700.82,168.52,9
+ORD-0101,22023-02-22,Corporate,Ohio,East,Office Supplies,Binders,4596.35,889.55,3
+ORD-0102,22021-01-21,Consumer,Illinois,South,Technology,Accessories,3913.45,151.82,2
+ORD-0103,22021-04-17,Consumer,Florida,West,Technology,Accessories,2102.39,-120.52,8
+ORD-0104,22023-08-13,Home Office,Ohio,South,Office Supplies,Paper,4495.37,11.55,1
+ORD-0105,22022-01-22,Home Office,Pennsylvania,South,Technology,Computers,3888.86,492.5,2
+ORD-0106,22023-04-03,Home Office,Illinois,East,Technology,Computers,950.54,314.53,7
+ORD-0107,22023-07-01,Consumer,New York,Central,Furniture,Tables,822.96,212.31,8
+ORD-0108,22023-08-19,Home Office,Pennsylvania,Central,Technology,Accessories,565.34,169.58,3
+ORD-0109,22022-08-05,Home Office,New York,South,Technology,Accessories,4043.91,1542.04,4
+ORD-0110,22023-10-16,Corporate,Ohio,East,Furniture,Chairs,473.27,1.87,3
+ORD-0111,22021-05-03,Corporate,New York,South,Technology,Accessories,1742.0,51.76,2
+ORD-0112,22021-06-12,Consumer,Florida,South,Office Supplies,Storage,3880.48,315.79,5
+ORD-0113,22022-08-18,Consumer,Pennsylvania,East,Office Supplies,Binders,4927.57,667.85,1
+ORD-0114,22021-09-26,Corporate,Michigan,East,Office Supplies,Paper,1326.54,-40.22,4
+ORD-0115,22021-11-09,Home Office,New York,West,Furniture,Chairs,4121.79,679.4,4
+ORD-0116,22022-10-21,Consumer,Washington,West,Furniture,Tables,3615.0,-168.86,6
+ORD-0117,22022-12-26,Home Office,Illinois,Central,Office Supplies,Paper,3183.84,468.46,1
+ORD-0118,22023-01-11,Corporate,New York,East,Technology,Computers,459.85,92.69,5
+ORD-0119,22022-02-05,Home Office,Ohio,Central,Office Supplies,Paper,2013.41,759.14,6
+ORD-0120,22023-04-09,Home Office,Florida,South,Technology,Computers,304.56,45.13,2
+ORD-0121,22021-01-07,Consumer,Michigan,West,Furniture,Tables,2502.68,611.16,9
+ORD-0122,22022-06-17,Home Office,Washington,East,Office Supplies,Storage,2971.64,239.18,1
+ORD-0123,22022-08-23,Home Office,California,Central,Furniture,Chairs,3804.04,834.89,1
+ORD-0124,22022-09-13,Consumer,Illinois,South,Technology,Computers,3250.99,801.65,9
+ORD-0125,22021-07-14,Home Office,Georgia,South,Furniture,Bookcases,2801.24,382.66,7
+ORD-0126,22022-11-07,Home Office,Michigan,Central,Office Supplies,Paper,4724.12,647.71,4
+ORD-0127,22021-08-03,Home Office,Georgia,Central,Office Supplies,Binders,1188.54,-47.2,2
+ORD-0128,22023-12-22,Home Office,Georgia,South,Technology,Accessories,2883.52,870.79,4
+ORD-0129,22022-12-27,Consumer,California,East,Technology,Phones,1203.15,-105.64,2
+ORD-0130,22023-07-21,Home Office,New York,West,Office Supplies,Paper,96.95,-7.14,1
+ORD-0131,22021-07-03,Corporate,Georgia,West,Technology,Accessories,2636.47,701.66,1
+ORD-0132,22022-05-15,Corporate,New York,South,Technology,Computers,258.36,-23.53,9
+ORD-0133,22022-05-07,Home Office,Florida,South,Technology,Phones,3942.41,-217.99,6
+ORD-0134,22023-04-21,Consumer,New York,South,Office Supplies,Binders,371.68,37.46,6
+ORD-0135,22022-09-24,Home Office,Georgia,East,Office Supplies,Paper,1141.41,-7.74,3
+ORD-0136,22023-01-27,Home Office,Illinois,West,Furniture,Chairs,2615.39,519.51,1
+ORD-0137,22021-08-15,Corporate,New York,East,Furniture,Bookcases,4492.31,591.59,8
+ORD-0138,22023-09-03,Corporate,Washington,South,Technology,Phones,1986.29,72.46,9
+ORD-0139,22023-08-24,Consumer,Georgia,South,Technology,Computers,4661.37,1247.41,2
+ORD-0140,22022-06-13,Corporate,Washington,South,Office Supplies,Binders,4812.5,-217.84,5
+ORD-0141,22023-08-06,Corporate,Texas,South,Technology,Computers,3327.45,571.95,1
+ORD-0142,22023-09-07,Consumer,Michigan,Central,Office Supplies,Paper,4653.95,-219.12,6
+ORD-0143,22023-07-07,Consumer,Georgia,West,Technology,Accessories,75.47,23.39,5
+ORD-0144,22021-12-09,Corporate,New York,South,Office Supplies,Binders,81.61,3.55,1
+ORD-0145,22023-06-02,Consumer,Pennsylvania,East,Technology,Accessories,1452.55,-131.87,9
+ORD-0146,22022-04-27,Consumer,Washington,East,Office Supplies,Storage,910.08,259.76,4
+ORD-0147,22021-06-14,Corporate,Georgia,West,Technology,Computers,3123.53,-240.91,2
+ORD-0148,22023-04-06,Home Office,Florida,South,Office Supplies,Paper,3803.4,-333.58,1
+ORD-0149,22022-07-17,Home Office,Texas,South,Office Supplies,Storage,2257.22,83.1,4
+ORD-0150,22023-11-22,Home Office,Ohio,West,Office Supplies,Paper,1142.81,-67.21,4
+ORD-0151,22021-05-06,Corporate,California,Central,Office Supplies,Storage,4552.15,1496.2,4
+ORD-0152,22021-10-17,Home Office,Texas,West,Office Supplies,Paper,4475.79,67.04,3
+ORD-0153,22021-01-20,Corporate,Pennsylvania,Central,Technology,Computers,501.26,-11.61,2
+ORD-0154,22023-04-17,Corporate,Washington,West,Office Supplies,Storage,3992.86,562.04,7
+ORD-0155,22022-06-11,Home Office,Michigan,East,Furniture,Chairs,1663.33,324.57,8
+ORD-0156,22022-02-01,Corporate,Washington,South,Technology,Phones,2425.7,485.16,9
+ORD-0157,22021-01-22,Home Office,Illinois,South,Furniture,Chairs,558.82,103.63,6
+ORD-0158,22022-01-13,Consumer,New York,South,Technology,Computers,484.94,36.52,1
+ORD-0159,22023-10-10,Corporate,New York,Central,Furniture,Tables,3462.85,1039.87,2
+ORD-0160,22022-09-18,Home Office,Texas,South,Office Supplies,Paper,4684.25,-346.7,9
+ORD-0161,22022-10-10,Home Office,Ohio,South,Furniture,Tables,3929.97,551.97,9
+ORD-0162,22021-09-14,Home Office,Illinois,East,Furniture,Bookcases,4365.33,41.94,7
+ORD-0163,22023-12-05,Home Office,Washington,Central,Technology,Phones,2799.05,726.64,6
+ORD-0164,22023-06-21,Home Office,Georgia,Central,Technology,Accessories,201.73,5.82,1
+ORD-0165,22022-04-09,Consumer,Pennsylvania,West,Office Supplies,Binders,2548.98,437.53,3
+ORD-0166,22023-02-19,Corporate,Florida,East,Furniture,Chairs,3975.13,904.36,3
+ORD-0167,22022-08-04,Consumer,Texas,West,Furniture,Tables,4188.19,74.95,8
+ORD-0168,22021-05-15,Home Office,New York,East,Furniture,Bookcases,392.21,46.51,6
+ORD-0169,22023-06-03,Corporate,Florida,West,Furniture,Bookcases,3278.01,183.81,2
+ORD-0170,22023-11-01,Consumer,California,Central,Technology,Phones,4424.36,535.4,9
+ORD-0171,22022-04-12,Consumer,California,South,Technology,Accessories,1927.83,390.9,5
+ORD-0172,22023-06-14,Home Office,Pennsylvania,West,Technology,Phones,1068.91,-47.07,2
+ORD-0173,22021-01-27,Corporate,Washington,Central,Furniture,Chairs,654.44,82.52,5
+ORD-0174,22022-04-25,Corporate,Texas,West,Technology,Phones,4933.82,1887.48,2
+ORD-0175,22023-11-23,Home Office,Ohio,West,Furniture,Chairs,2469.79,576.53,4
+ORD-0176,22023-08-06,Corporate,New York,South,Furniture,Chairs,4851.06,-257.35,8
+ORD-0177,22023-07-18,Consumer,New York,East,Technology,Accessories,4725.84,1141.88,2
+ORD-0178,22023-08-19,Consumer,Pennsylvania,South,Technology,Computers,3987.78,1432.96,1
+ORD-0179,22022-12-01,Consumer,Washington,West,Office Supplies,Binders,838.47,169.77,9
+ORD-0180,22021-09-14,Consumer,Michigan,South,Technology,Phones,590.09,132.92,6
+ORD-0181,22021-09-24,Corporate,New York,East,Furniture,Bookcases,1620.12,541.85,1
+ORD-0182,22023-01-19,Consumer,Michigan,Central,Furniture,Tables,1863.98,182.83,5
+ORD-0183,22023-12-14,Consumer,California,West,Technology,Phones,122.6,23.73,8
+ORD-0184,22021-10-26,Home Office,Michigan,East,Furniture,Tables,4759.82,1540.2,5
+ORD-0185,22023-11-12,Home Office,Washington,East,Technology,Phones,3836.17,1175.76,2
+ORD-0186,22023-07-04,Home Office,Washington,West,Office Supplies,Storage,4488.74,-288.89,9
+ORD-0187,22021-06-16,Consumer,Florida,Central,Office Supplies,Storage,1013.06,-17.05,4
+ORD-0188,22022-02-11,Corporate,Texas,Central,Technology,Computers,2029.53,788.19,9
+ORD-0189,22021-07-04,Home Office,Georgia,South,Office Supplies,Storage,1511.63,448.51,8
+ORD-0190,22022-11-22,Consumer,California,East,Furniture,Bookcases,62.79,13.75,5
+ORD-0191,22021-10-04,Corporate,Georgia,West,Technology,Computers,4505.11,345.59,5
+ORD-0192,22021-02-18,Corporate,Ohio,South,Furniture,Bookcases,3844.95,-96.69,7
+ORD-0193,22021-07-15,Corporate,Texas,West,Technology,Accessories,2700.02,-29.1,5
+ORD-0194,22022-09-07,Consumer,Georgia,South,Office Supplies,Storage,2509.0,988.28,3
+ORD-0195,22021-07-14,Corporate,Georgia,Central,Technology,Computers,3636.36,-334.87,8
+ORD-0196,22021-04-09,Home Office,Georgia,East,Office Supplies,Binders,474.01,164.53,3
+ORD-0197,22021-01-08,Home Office,Michigan,East,Technology,Accessories,4167.72,978.59,5
+ORD-0198,22022-03-06,Consumer,Illinois,Central,Furniture,Tables,992.11,-73.25,2
+ORD-0199,22022-12-23,Corporate,Ohio,East,Technology,Accessories,489.4,186.38,9
+ORD-0200,22021-12-19,Home Office,Michigan,East,Furniture,Tables,4907.12,674.45,7
+ORD-0201,22021-05-07,Consumer,Pennsylvania,South,Furniture,Chairs,510.0,14.55,8
+ORD-0202,22021-04-09,Corporate,Illinois,South,Technology,Phones,1550.49,48.93,2
+ORD-0203,22021-11-18,Consumer,Michigan,Central,Technology,Computers,4135.17,164.79,4
+ORD-0204,22023-06-10,Home Office,Illinois,Central,Office Supplies,Binders,2854.55,272.67,1
+ORD-0205,22022-06-15,Corporate,Texas,West,Furniture,Tables,749.33,4.49,9
+ORD-0206,22022-04-25,Home Office,New York,East,Technology,Accessories,2886.56,1057.54,2
+ORD-0207,22022-01-03,Home Office,Florida,West,Technology,Computers,3050.95,861.6,4
+ORD-0208,22021-02-15,Consumer,Michigan,East,Office Supplies,Paper,387.45,-33.74,9
+ORD-0209,22021-12-23,Corporate,Florida,Central,Technology,Phones,4264.67,-425.76,2
+ORD-0210,22022-10-24,Home Office,Washington,Central,Office Supplies,Storage,1098.19,156.27,2
+ORD-0211,22023-05-07,Consumer,Texas,Central,Office Supplies,Paper,650.86,33.61,3
+ORD-0212,22023-12-07,Consumer,California,South,Technology,Accessories,1565.96,331.9,6
+ORD-0213,22022-03-05,Home Office,Florida,West,Furniture,Bookcases,1870.41,200.26,7
+ORD-0214,22022-11-10,Corporate,Ohio,West,Technology,Computers,2121.97,626.34,5
+ORD-0215,22021-05-18,Consumer,Ohio,South,Office Supplies,Binders,4179.8,897.19,5
+ORD-0216,22023-01-23,Consumer,Florida,South,Technology,Phones,2762.4,351.35,4
+ORD-0217,22022-08-10,Corporate,Florida,East,Technology,Computers,4062.9,841.19,6
+ORD-0218,22021-08-10,Consumer,California,West,Technology,Computers,1611.26,393.26,1
+ORD-0219,22023-07-17,Consumer,Pennsylvania,South,Furniture,Tables,3313.8,1151.74,8
+ORD-0220,22023-05-08,Consumer,Ohio,South,Office Supplies,Paper,3700.3,577.66,5
+ORD-0221,22023-08-21,Consumer,California,Central,Technology,Phones,571.57,-46.99,4
+ORD-0222,22023-03-05,Home Office,Florida,East,Furniture,Bookcases,3323.78,-24.6,5
+ORD-0223,22022-12-25,Corporate,Pennsylvania,South,Furniture,Tables,4499.56,1310.46,8
+ORD-0224,22021-04-25,Home Office,New York,Central,Technology,Computers,3094.31,889.05,9
+ORD-0225,22021-04-13,Corporate,New York,East,Furniture,Bookcases,1499.47,584.77,6
+ORD-0226,22022-01-08,Home Office,New York,South,Technology,Accessories,4644.01,57.16,9
+ORD-0227,22022-06-14,Consumer,Georgia,South,Office Supplies,Binders,1405.27,511.74,3
+ORD-0228,22023-07-21,Corporate,Georgia,Central,Technology,Phones,4240.25,1524.21,2
+ORD-0229,22022-07-22,Corporate,Pennsylvania,West,Technology,Computers,943.94,-68.97,6
+ORD-0230,22021-05-23,Corporate,New York,East,Office Supplies,Paper,3643.6,1125.48,3
+ORD-0231,22021-08-07,Consumer,Washington,Central,Technology,Computers,3079.11,-144.82,7
+ORD-0232,22022-10-03,Home Office,Washington,South,Office Supplies,Paper,96.19,2.25,5
+ORD-0233,22023-09-27,Corporate,Georgia,South,Technology,Accessories,2797.67,745.68,7
+ORD-0234,22022-10-02,Corporate,Michigan,West,Office Supplies,Binders,4207.82,1331.1,9
+ORD-0235,22023-06-15,Home Office,Texas,South,Technology,Phones,4389.42,1747.72,4
+ORD-0236,22022-05-21,Home Office,Illinois,South,Technology,Computers,3332.06,-330.07,7
+ORD-0237,22021-04-24,Consumer,Florida,East,Furniture,Tables,2041.52,688.26,3
+ORD-0238,22022-02-17,Corporate,Florida,Central,Technology,Computers,3030.62,-268.31,3
+ORD-0239,22022-10-16,Consumer,Illinois,Central,Office Supplies,Binders,3553.02,1045.68,3
+ORD-0240,22021-02-22,Home Office,California,Central,Technology,Computers,1888.54,-129.8,9
+ORD-0241,22023-06-09,Home Office,Illinois,West,Technology,Phones,4956.08,1356.03,7
+ORD-0242,22022-02-13,Consumer,Florida,West,Furniture,Chairs,868.21,217.16,6
+ORD-0243,22023-10-05,Consumer,Texas,Central,Furniture,Chairs,4271.0,54.54,5
+ORD-0244,22022-04-01,Corporate,Washington,East,Technology,Phones,296.72,104.43,3
+ORD-0245,22021-04-12,Corporate,Illinois,West,Technology,Computers,3301.93,1249.14,8
+ORD-0246,22023-12-10,Home Office,Ohio,East,Furniture,Tables,3946.28,1528.86,6
+ORD-0247,22023-04-04,Consumer,Michigan,East,Technology,Phones,3117.51,564.26,5
+ORD-0248,22023-02-15,Corporate,Ohio,Central,Furniture,Chairs,3675.62,640.15,8
+ORD-0249,22021-05-23,Corporate,Georgia,East,Office Supplies,Paper,4907.42,138.71,3
+ORD-0250,22023-09-01,Home Office,California,South,Furniture,Chairs,4737.83,1817.8,9
+ORD-0251,22023-06-26,Consumer,Georgia,South,Furniture,Chairs,2828.05,457.28,2
+ORD-0252,22021-02-10,Consumer,Illinois,Central,Office Supplies,Paper,454.54,58.7,1
+ORD-0253,22022-10-22,Consumer,Illinois,East,Technology,Phones,2338.36,247.59,7
+ORD-0254,22023-01-26,Home Office,Georgia,South,Office Supplies,Binders,1046.75,30.68,4
+ORD-0255,22021-06-08,Home Office,Illinois,South,Office Supplies,Binders,850.02,23.59,9
+ORD-0256,22022-03-03,Consumer,New York,West,Furniture,Tables,4550.64,770.65,4
+ORD-0257,22023-02-12,Consumer,Ohio,South,Furniture,Bookcases,512.37,61.76,8
+ORD-0258,22023-09-18,Consumer,Washington,South,Furniture,Chairs,2010.05,718.68,8
+ORD-0259,22023-03-01,Home Office,New York,South,Furniture,Tables,4491.07,-69.94,6
+ORD-0260,22023-05-19,Consumer,Pennsylvania,South,Technology,Accessories,2229.6,462.97,6
+ORD-0261,22023-07-04,Consumer,Ohio,East,Technology,Accessories,656.05,172.27,2
+ORD-0262,22021-09-02,Home Office,Ohio,Central,Furniture,Tables,510.5,-43.55,4
+ORD-0263,22021-12-06,Home Office,Washington,East,Furniture,Tables,4297.98,1330.36,2
+ORD-0264,22021-05-24,Home Office,New York,Central,Office Supplies,Paper,1308.89,405.27,5
+ORD-0265,22022-09-23,Home Office,Washington,West,Furniture,Tables,3711.37,-16.22,9
+ORD-0266,22021-02-06,Consumer,Texas,West,Furniture,Chairs,1659.26,403.47,7
+ORD-0267,22023-03-15,Home Office,Ohio,South,Technology,Phones,3486.05,544.97,6
+ORD-0268,22021-04-09,Consumer,Michigan,Central,Office Supplies,Paper,4694.61,1575.52,7
+ORD-0269,22021-06-24,Home Office,New York,Central,Office Supplies,Paper,3370.12,607.36,2
+ORD-0270,22022-03-17,Consumer,Florida,East,Furniture,Tables,2093.17,630.42,4
+ORD-0271,22022-09-09,Home Office,Illinois,East,Technology,Computers,1496.48,531.83,3
+ORD-0272,22023-09-06,Home Office,Michigan,East,Technology,Accessories,1443.53,485.57,8
+ORD-0273,22022-09-14,Consumer,Pennsylvania,South,Technology,Phones,111.4,14.97,9
+ORD-0274,22022-09-02,Home Office,Michigan,Central,Office Supplies,Paper,288.31,101.33,8
+ORD-0275,22023-07-11,Consumer,Illinois,East,Technology,Phones,2680.02,855.13,3
+ORD-0276,22021-03-09,Consumer,Washington,West,Furniture,Tables,2467.45,663.21,9
+ORD-0277,22021-07-19,Consumer,Pennsylvania,East,Office Supplies,Paper,2180.62,127.51,9
+ORD-0278,22023-06-23,Consumer,Pennsylvania,East,Furniture,Chairs,2978.9,748.65,4
+ORD-0279,22022-08-08,Corporate,Texas,South,Office Supplies,Binders,3023.22,821.7,1
+ORD-0280,22022-01-19,Consumer,Illinois,East,Office Supplies,Binders,246.84,49.87,8
+ORD-0281,22022-03-13,Home Office,California,West,Furniture,Chairs,2264.97,310.63,1
+ORD-0282,22023-04-21,Corporate,California,West,Technology,Computers,584.73,40.6,5
+ORD-0283,22021-09-24,Corporate,Illinois,East,Technology,Computers,4092.58,173.04,1
+ORD-0284,22021-07-11,Home Office,Ohio,Central,Technology,Accessories,2493.06,626.08,3
+ORD-0285,22021-05-13,Home Office,California,East,Technology,Accessories,1327.96,315.13,1
+ORD-0286,22021-11-17,Consumer,Georgia,South,Furniture,Bookcases,60.41,15.63,7
+ORD-0287,22021-04-20,Corporate,New York,East,Office Supplies,Binders,1876.81,-74.11,8
+ORD-0288,22023-09-10,Home Office,Georgia,South,Technology,Phones,4711.54,1103.85,9
+ORD-0289,22022-03-20,Corporate,Georgia,Central,Furniture,Bookcases,4570.77,942.89,3
+ORD-0290,22022-03-09,Consumer,New York,West,Furniture,Bookcases,2693.14,-77.92,1
+ORD-0291,22021-10-23,Home Office,California,Central,Furniture,Bookcases,4555.17,1384.82,9
+ORD-0292,22023-02-21,Corporate,Washington,South,Technology,Computers,2049.29,-125.4,9
+ORD-0293,22023-12-08,Home Office,New York,East,Furniture,Tables,2917.37,815.92,7
+ORD-0294,22021-08-07,Corporate,Michigan,Central,Office Supplies,Binders,1904.04,-31.55,5
+ORD-0295,22021-10-17,Home Office,Florida,West,Technology,Phones,3246.82,709.27,1
+ORD-0296,22021-04-24,Corporate,New York,South,Furniture,Chairs,878.43,339.09,8
+ORD-0297,22023-06-18,Corporate,Florida,Central,Office Supplies,Storage,4631.9,495.96,3
+ORD-0298,22022-05-03,Corporate,Washington,West,Furniture,Bookcases,4185.63,356.61,5
+ORD-0299,22021-11-04,Consumer,New York,South,Office Supplies,Binders,4807.62,455.48,6
+ORD-0300,22022-06-10,Consumer,California,West,Technology,Phones,1272.19,406.18,3
+ORD-0301,22021-12-19,Consumer,Georgia,Central,Furniture,Chairs,1213.43,382.65,4
+ORD-0302,22023-02-03,Consumer,Texas,South,Technology,Accessories,2470.04,249.2,1
+ORD-0303,22023-05-17,Corporate,Pennsylvania,West,Furniture,Tables,3667.55,-95.39,5
+ORD-0304,22023-06-22,Corporate,Washington,Central,Technology,Computers,2690.26,901.2,5
+ORD-0305,22021-10-26,Consumer,Washington,South,Office Supplies,Storage,4723.01,-120.92,3
+ORD-0306,22023-01-19,Corporate,Georgia,Central,Furniture,Bookcases,2835.42,341.99,9
+ORD-0307,22023-02-07,Corporate,Washington,Central,Furniture,Chairs,2245.11,451.4,4
+ORD-0308,22021-01-06,Consumer,Michigan,South,Technology,Accessories,4242.5,1470.22,3
+ORD-0309,22022-06-16,Corporate,Ohio,West,Office Supplies,Storage,3627.4,893.31,5
+ORD-0310,22021-03-08,Corporate,Texas,South,Furniture,Chairs,4989.21,1189.48,1
+ORD-0311,22021-05-08,Consumer,Texas,Central,Office Supplies,Binders,3715.36,-106.17,8
+ORD-0312,22022-08-06,Home Office,California,Central,Technology,Phones,2025.55,529.83,4
+ORD-0313,22021-02-16,Corporate,Texas,South,Office Supplies,Storage,80.14,-3.97,6
+ORD-0314,22022-12-15,Corporate,New York,Central,Furniture,Chairs,768.72,196.07,8
+ORD-0315,22022-08-21,Home Office,Texas,Central,Office Supplies,Binders,2055.26,725.62,7
+ORD-0316,22021-05-22,Corporate,Michigan,West,Office Supplies,Paper,1112.41,120.21,9
+ORD-0317,22022-10-18,Corporate,Ohio,Central,Office Supplies,Paper,4116.09,729.9,4
+ORD-0318,22023-06-08,Consumer,Florida,South,Furniture,Tables,2838.28,-113.6,7
+ORD-0319,22022-11-17,Corporate,New York,Central,Furniture,Bookcases,1394.16,141.12,9
+ORD-0320,22022-01-06,Corporate,New York,East,Furniture,Chairs,360.31,115.18,9
+ORD-0321,22023-03-04,Consumer,Michigan,South,Technology,Phones,2846.67,948.72,4
+ORD-0322,22022-08-26,Consumer,Texas,Central,Furniture,Bookcases,4822.19,-266.93,7
+ORD-0323,22022-07-01,Home Office,Michigan,South,Technology,Phones,1308.45,441.94,5
+ORD-0324,22021-05-10,Corporate,Michigan,South,Office Supplies,Paper,2403.26,521.92,5
+ORD-0325,22023-02-07,Consumer,Ohio,East,Technology,Phones,3190.4,910.51,9
+ORD-0326,22023-02-24,Consumer,Washington,East,Technology,Phones,1099.37,251.4,6
+ORD-0327,22021-02-18,Consumer,Ohio,South,Furniture,Chairs,2003.94,732.25,4
+ORD-0328,22022-01-13,Corporate,Washington,South,Office Supplies,Binders,4456.56,194.77,3
+ORD-0329,22021-12-06,Corporate,Illinois,East,Technology,Phones,544.34,132.83,5
+ORD-0330,22022-03-12,Corporate,Florida,West,Furniture,Tables,2489.68,254.31,1
+ORD-0331,22022-06-08,Corporate,Michigan,Central,Furniture,Chairs,3823.43,487.33,1
+ORD-0332,22023-09-25,Corporate,Washington,East,Furniture,Bookcases,645.03,21.15,5
+ORD-0333,22022-12-13,Consumer,Ohio,East,Technology,Accessories,56.7,2.83,4
+ORD-0334,22021-07-27,Home Office,Michigan,Central,Office Supplies,Storage,3912.86,504.75,6
+ORD-0335,22021-12-09,Corporate,New York,West,Office Supplies,Paper,2395.36,-170.26,8
+ORD-0336,22023-12-10,Corporate,Florida,South,Office Supplies,Paper,3895.79,9.7,7
+ORD-0337,22021-03-04,Home Office,Georgia,West,Technology,Computers,777.47,237.57,8
+ORD-0338,22023-04-15,Consumer,California,South,Office Supplies,Storage,1719.83,451.44,9
+ORD-0339,22021-02-22,Corporate,New York,East,Office Supplies,Paper,88.82,19.14,8
+ORD-0340,22021-10-22,Home Office,New York,East,Technology,Computers,3414.12,-211.27,6
+ORD-0341,22021-03-17,Corporate,Georgia,East,Furniture,Tables,870.46,106.87,1
+ORD-0342,22023-12-12,Consumer,Illinois,East,Office Supplies,Paper,4974.36,1272.75,9
+ORD-0343,22023-07-04,Home Office,New York,West,Office Supplies,Paper,1109.09,-103.68,6
+ORD-0344,22023-11-08,Consumer,New York,Central,Office Supplies,Paper,2631.23,1022.64,7
+ORD-0345,22022-01-24,Home Office,Florida,South,Technology,Computers,2318.26,673.86,4
+ORD-0346,22021-10-24,Consumer,Illinois,West,Furniture,Tables,3932.88,348.03,5
+ORD-0347,22022-05-09,Home Office,Pennsylvania,Central,Furniture,Tables,1266.75,128.43,4
+ORD-0348,22021-09-20,Home Office,New York,Central,Furniture,Bookcases,3816.99,327.73,4
+ORD-0349,22023-11-20,Consumer,Texas,Central,Technology,Computers,1413.96,298.37,4
+ORD-0350,22022-01-23,Consumer,Florida,East,Technology,Accessories,998.39,358.54,4
+ORD-0351,22021-10-13,Consumer,Michigan,Central,Furniture,Bookcases,4783.78,-123.95,8
+ORD-0352,22023-05-13,Home Office,Washington,South,Technology,Phones,2607.66,728.55,3
+ORD-0353,22021-05-15,Corporate,Ohio,Central,Office Supplies,Storage,3827.39,1192.54,4
+ORD-0354,22023-07-26,Consumer,Pennsylvania,West,Furniture,Chairs,212.41,46.31,4
+ORD-0355,22023-08-02,Home Office,California,West,Office Supplies,Storage,4142.4,-315.57,4
+ORD-0356,22021-01-13,Corporate,Texas,South,Technology,Computers,2718.52,112.1,7
+ORD-0357,22021-09-05,Corporate,Washington,East,Technology,Accessories,2972.63,-206.11,6
+ORD-0358,22022-05-22,Home Office,Ohio,South,Technology,Computers,1554.52,23.64,3
+ORD-0359,22021-05-25,Home Office,Florida,Central,Office Supplies,Binders,3807.39,779.81,5
+ORD-0360,22023-06-21,Corporate,Michigan,East,Office Supplies,Storage,2058.47,21.09,6
+ORD-0361,22023-10-17,Home Office,California,South,Furniture,Chairs,3561.14,-58.19,9
+ORD-0362,22023-09-01,Consumer,Michigan,East,Office Supplies,Binders,693.21,124.81,1
+ORD-0363,22021-08-27,Consumer,Florida,Central,Office Supplies,Paper,837.17,-8.29,7
+ORD-0364,22023-09-13,Corporate,Ohio,Central,Furniture,Chairs,1406.65,426.97,9
+ORD-0365,22023-01-01,Consumer,Florida,South,Furniture,Tables,3520.79,927.83,7
+ORD-0366,22021-03-14,Corporate,Florida,East,Technology,Accessories,3921.75,-148.28,1
+ORD-0367,22021-03-19,Home Office,Florida,Central,Furniture,Chairs,3545.66,592.64,8
+ORD-0368,22022-03-20,Consumer,Illinois,West,Technology,Phones,4764.71,63.67,9
+ORD-0369,22023-09-23,Corporate,Pennsylvania,East,Office Supplies,Storage,3993.57,100.77,8
+ORD-0370,22023-02-17,Home Office,Ohio,South,Office Supplies,Binders,1275.17,-23.71,1
+ORD-0371,22021-06-22,Home Office,Washington,Central,Furniture,Chairs,1703.55,453.74,5
+ORD-0372,22023-06-04,Consumer,New York,East,Office Supplies,Paper,1695.66,-121.59,7
+ORD-0373,22023-07-24,Home Office,Illinois,South,Technology,Phones,1035.01,112.99,6
+ORD-0374,22021-08-02,Consumer,Georgia,Central,Technology,Computers,384.14,61.21,1
+ORD-0375,22022-10-12,Consumer,Michigan,West,Furniture,Tables,2931.81,6.51,1
+ORD-0376,22021-03-22,Corporate,Georgia,Central,Office Supplies,Storage,1379.24,60.32,6
+ORD-0377,22021-06-12,Home Office,Ohio,Central,Furniture,Bookcases,388.25,44.72,4
+ORD-0378,22021-02-01,Corporate,New York,Central,Office Supplies,Storage,3533.77,306.13,9
+ORD-0379,22022-04-15,Home Office,Florida,Central,Furniture,Chairs,4736.33,-222.83,5
+ORD-0380,22022-04-17,Home Office,Washington,Central,Office Supplies,Binders,3520.64,845.15,1
+ORD-0381,22021-10-16,Home Office,Michigan,West,Technology,Accessories,2025.22,647.87,6
+ORD-0382,22022-02-15,Home Office,New York,East,Furniture,Chairs,508.5,139.43,9
+ORD-0383,22022-03-09,Home Office,Michigan,Central,Office Supplies,Paper,2967.8,613.28,9
+ORD-0384,22021-05-25,Home Office,Pennsylvania,South,Furniture,Tables,4393.48,1183.43,1
+ORD-0385,22021-02-16,Home Office,New York,Central,Furniture,Chairs,3677.03,747.78,2
+ORD-0386,22023-04-10,Home Office,Illinois,East,Office Supplies,Binders,4666.92,803.3,3
+ORD-0387,22022-08-06,Home Office,Pennsylvania,Central,Furniture,Chairs,388.87,33.27,9
+ORD-0388,22022-05-02,Consumer,California,Central,Office Supplies,Paper,3348.99,983.58,5
+ORD-0389,22022-12-02,Corporate,Illinois,Central,Technology,Computers,764.72,223.29,2
+ORD-0390,22021-04-24,Consumer,Georgia,South,Office Supplies,Binders,2971.65,308.51,6
+ORD-0391,22022-02-16,Corporate,Texas,Central,Office Supplies,Paper,2073.45,750.62,5
+ORD-0392,22022-07-03,Consumer,Georgia,West,Technology,Phones,3616.8,1132.94,3
+ORD-0393,22023-09-24,Corporate,Pennsylvania,South,Technology,Phones,1816.59,139.69,4
+ORD-0394,22022-10-17,Consumer,Ohio,Central,Technology,Phones,1898.92,67.89,1
+ORD-0395,22021-03-10,Home Office,Illinois,West,Technology,Phones,1777.01,285.74,5
+ORD-0396,22022-09-23,Home Office,Ohio,South,Office Supplies,Paper,115.59,5.55,5
+ORD-0397,22021-07-12,Consumer,Ohio,South,Technology,Computers,59.86,15.53,6
+ORD-0398,22022-01-14,Consumer,Illinois,East,Furniture,Tables,2100.29,559.11,3
+ORD-0399,22021-10-15,Corporate,Texas,Central,Furniture,Tables,3058.38,69.35,7
+ORD-0400,22022-12-15,Home Office,Illinois,Central,Furniture,Bookcases,2880.97,1132.58,9
+ORD-0401,22022-08-02,Home Office,Texas,West,Technology,Computers,3525.62,-49.9,2
+ORD-0402,22021-01-24,Corporate,California,East,Office Supplies,Paper,2503.73,917.78,7
+ORD-0403,22021-03-01,Corporate,Washington,Central,Furniture,Chairs,1061.37,163.35,5
+ORD-0404,22021-03-22,Home Office,Michigan,West,Technology,Computers,2825.36,605.23,9
+ORD-0405,22021-03-14,Corporate,Michigan,West,Technology,Phones,680.56,29.1,7
+ORD-0406,22021-03-08,Consumer,New York,Central,Technology,Accessories,116.17,12.18,9
+ORD-0407,22022-12-25,Corporate,New York,South,Furniture,Bookcases,949.53,257.84,4
+ORD-0408,22021-06-19,Consumer,New York,East,Technology,Phones,2195.69,875.18,3
+ORD-0409,22023-04-17,Home Office,Pennsylvania,East,Office Supplies,Binders,2347.98,613.69,2
+ORD-0410,22023-09-16,Consumer,New York,South,Technology,Accessories,2926.02,330.74,5
+ORD-0411,22023-05-09,Consumer,Georgia,Central,Technology,Computers,1075.85,276.08,7
+ORD-0412,22023-03-21,Consumer,Georgia,West,Office Supplies,Binders,2194.16,630.06,5
+ORD-0413,22021-11-08,Consumer,Georgia,East,Furniture,Tables,1391.17,1.57,9
+ORD-0414,22023-01-26,Home Office,Georgia,East,Technology,Accessories,2944.11,-97.67,3
+ORD-0415,22022-09-13,Corporate,California,East,Office Supplies,Binders,1357.11,501.5,1
+ORD-0416,22022-10-23,Home Office,Florida,East,Technology,Computers,3326.75,1022.88,4
+ORD-0417,22021-04-05,Corporate,Florida,South,Office Supplies,Binders,1873.32,217.63,1
+ORD-0418,22023-05-25,Home Office,Washington,East,Office Supplies,Binders,3168.7,1042.69,6
+ORD-0419,22021-07-08,Home Office,Pennsylvania,South,Furniture,Bookcases,4980.98,1557.59,2
+ORD-0420,22023-11-15,Home Office,Illinois,East,Office Supplies,Paper,4042.99,1330.19,3
+ORD-0421,22023-05-03,Home Office,Texas,West,Technology,Phones,3929.5,719.45,5
+ORD-0422,22021-04-03,Corporate,Pennsylvania,Central,Furniture,Tables,242.74,77.33,3
+ORD-0423,22021-04-10,Home Office,Georgia,West,Technology,Phones,4953.86,1378.98,2
+ORD-0424,22023-08-27,Home Office,Florida,West,Technology,Accessories,1926.68,165.2,5
+ORD-0425,22021-10-27,Corporate,New York,West,Technology,Accessories,3589.75,705.67,2
+ORD-0426,22023-05-09,Home Office,Pennsylvania,East,Office Supplies,Binders,3176.64,-231.27,9
+ORD-0427,22023-04-22,Consumer,Texas,East,Furniture,Tables,2098.45,4.37,6
+ORD-0428,22021-07-22,Corporate,New York,West,Furniture,Bookcases,898.6,113.93,8
+ORD-0429,22022-02-22,Corporate,Pennsylvania,Central,Furniture,Tables,2884.41,111.07,4
+ORD-0430,22022-04-20,Home Office,Pennsylvania,South,Furniture,Bookcases,207.13,23.13,1
+ORD-0431,22023-08-09,Consumer,Ohio,East,Office Supplies,Binders,1023.44,275.01,8
+ORD-0432,22021-07-14,Corporate,Washington,South,Office Supplies,Storage,3114.01,1153.39,5
+ORD-0433,22022-03-12,Consumer,California,Central,Office Supplies,Paper,2781.79,819.81,7
+ORD-0434,22022-08-20,Corporate,Florida,Central,Furniture,Tables,549.84,-8.94,5
+ORD-0435,22023-08-17,Home Office,Michigan,East,Office Supplies,Paper,1137.55,-102.08,7
+ORD-0436,22022-06-24,Consumer,Florida,South,Technology,Phones,4496.28,1296.73,6
+ORD-0437,22023-11-06,Home Office,New York,East,Office Supplies,Storage,2838.87,857.06,5
+ORD-0438,22023-01-23,Corporate,Texas,South,Furniture,Tables,2236.65,877.03,9
+ORD-0439,22022-09-17,Consumer,New York,South,Furniture,Chairs,2892.72,675.76,8
+ORD-0440,22021-01-18,Home Office,Ohio,Central,Office Supplies,Binders,3837.54,1420.69,5
+ORD-0441,22023-09-07,Home Office,Illinois,Central,Technology,Phones,4305.98,445.25,7
+ORD-0442,22021-01-26,Consumer,Pennsylvania,South,Office Supplies,Paper,4098.39,635.55,9
+ORD-0443,22021-11-03,Home Office,Florida,East,Furniture,Bookcases,749.06,138.9,5
+ORD-0444,22021-06-06,Corporate,New York,East,Office Supplies,Paper,4851.14,900.52,9
+ORD-0445,22021-11-25,Home Office,Texas,East,Furniture,Bookcases,4233.35,1261.38,4
+ORD-0446,22023-06-17,Corporate,Washington,Central,Office Supplies,Paper,3770.8,798.43,2
+ORD-0447,22021-01-14,Consumer,Florida,East,Technology,Phones,1505.05,27.91,7
+ORD-0448,22021-12-22,Consumer,Ohio,Central,Office Supplies,Binders,3814.85,-86.8,2
+ORD-0449,22022-02-16,Consumer,Ohio,West,Furniture,Bookcases,895.01,-75.87,5
+ORD-0450,22021-04-20,Home Office,Texas,South,Office Supplies,Paper,2573.78,387.71,7
+ORD-0451,22022-01-15,Consumer,Florida,West,Furniture,Chairs,3990.24,1104.77,9
+ORD-0452,22023-12-11,Consumer,Michigan,East,Technology,Phones,1929.77,580.33,3
+ORD-0453,22022-05-22,Consumer,California,Central,Office Supplies,Storage,2850.62,1039.26,6
+ORD-0454,22021-01-21,Corporate,Texas,West,Furniture,Tables,1210.41,87.81,1
+ORD-0455,22023-12-06,Home Office,Pennsylvania,Central,Office Supplies,Binders,3006.6,681.57,8
+ORD-0456,22022-10-26,Home Office,Washington,Central,Furniture,Tables,4569.01,319.31,4
+ORD-0457,22023-10-27,Corporate,Ohio,South,Technology,Phones,1426.74,-41.19,8
+ORD-0458,22023-12-06,Consumer,Pennsylvania,East,Technology,Computers,969.38,83.61,4
+ORD-0459,22023-09-22,Home Office,Pennsylvania,Central,Office Supplies,Paper,4570.5,-24.24,8
+ORD-0460,22023-03-15,Corporate,Florida,East,Furniture,Chairs,1506.62,-64.18,1
+ORD-0461,22022-07-04,Home Office,Georgia,West,Office Supplies,Paper,4428.71,1540.22,7
+ORD-0462,22021-02-20,Corporate,California,South,Office Supplies,Storage,963.93,68.49,9
+ORD-0463,22021-10-21,Corporate,California,West,Technology,Computers,1534.71,303.94,9
+ORD-0464,22023-12-21,Consumer,Illinois,West,Technology,Computers,3678.35,843.56,2
+ORD-0465,22022-10-11,Home Office,Ohio,South,Office Supplies,Binders,1667.63,-157.75,7
+ORD-0466,22021-08-09,Home Office,Washington,East,Technology,Phones,506.23,97.47,5
+ORD-0467,22022-11-22,Home Office,Pennsylvania,West,Office Supplies,Binders,2684.84,-129.86,8
+ORD-0468,22022-05-25,Home Office,Ohio,West,Furniture,Tables,1238.35,-34.48,4
+ORD-0469,22023-01-10,Consumer,Pennsylvania,East,Technology,Accessories,1301.65,245.77,6
+ORD-0470,22023-08-26,Corporate,Illinois,West,Technology,Accessories,833.6,-61.78,6
+ORD-0471,22021-06-15,Corporate,California,East,Technology,Phones,2850.16,-24.69,8
+ORD-0472,22021-08-26,Home Office,California,Central,Furniture,Chairs,4666.15,-189.81,6
+ORD-0473,22023-05-18,Corporate,New York,West,Technology,Accessories,1593.42,39.65,2
+ORD-0474,22023-03-17,Home Office,Ohio,East,Technology,Phones,3879.18,-302.5,3
+ORD-0475,22022-12-07,Home Office,Florida,South,Office Supplies,Storage,4082.62,840.67,1
+ORD-0476,22022-10-08,Consumer,Texas,West,Office Supplies,Binders,2712.03,105.9,4
+ORD-0477,22022-03-07,Consumer,Georgia,South,Office Supplies,Binders,1195.33,180.75,9
+ORD-0478,22023-10-18,Home Office,Ohio,South,Technology,Computers,1617.1,69.29,6
+ORD-0479,22023-07-23,Corporate,Ohio,West,Furniture,Chairs,4173.0,710.03,4
+ORD-0480,22021-05-27,Corporate,Pennsylvania,East,Furniture,Tables,4512.84,34.31,8
+ORD-0481,22021-09-06,Home Office,California,East,Office Supplies,Storage,1093.89,359.45,8
+ORD-0482,22023-11-12,Corporate,Florida,West,Office Supplies,Binders,2299.3,667.01,9
+ORD-0483,22023-09-15,Consumer,New York,West,Office Supplies,Binders,1030.57,-69.21,5
+ORD-0484,22023-09-09,Consumer,New York,West,Office Supplies,Binders,3996.19,1047.47,7
+ORD-0485,22022-03-13,Corporate,Florida,Central,Technology,Computers,1213.22,382.26,6
+ORD-0486,22022-02-19,Consumer,New York,West,Office Supplies,Storage,300.58,-24.14,1
+ORD-0487,22021-12-07,Corporate,Georgia,West,Furniture,Bookcases,1602.85,38.37,4
+ORD-0488,22023-07-17,Home Office,Pennsylvania,East,Furniture,Tables,2771.85,-207.09,1
+ORD-0489,22021-12-13,Corporate,Florida,East,Technology,Phones,1472.27,58.7,7
+ORD-0490,22023-04-27,Home Office,Texas,West,Technology,Phones,848.77,157.87,5
+ORD-0491,22023-04-05,Corporate,Michigan,South,Office Supplies,Paper,2068.19,-76.97,2
+ORD-0492,22022-11-20,Home Office,Texas,West,Furniture,Tables,3225.45,96.49,6
+ORD-0493,22022-06-09,Home Office,Texas,Central,Office Supplies,Paper,4381.83,1293.78,4
+ORD-0494,22022-11-13,Home Office,Florida,West,Furniture,Tables,1834.35,432.24,2
+ORD-0495,22022-03-21,Home Office,Ohio,East,Furniture,Chairs,2910.14,969.22,3
+ORD-0496,22022-12-21,Corporate,Georgia,South,Furniture,Bookcases,3343.56,502.72,7
+ORD-0497,22023-05-12,Home Office,California,South,Office Supplies,Storage,3908.61,-359.2,2
+ORD-0498,22021-10-12,Home Office,California,West,Office Supplies,Paper,3967.74,798.45,4
+ORD-0499,22023-11-22,Corporate,Pennsylvania,Central,Office Supplies,Binders,4242.09,263.71,1
+ORD-0500,22022-04-01,Corporate,New York,South,Furniture,Chairs,1415.82,402.5,8
